@@ -1,0 +1,33 @@
+{
+  "name": "nav-badge-kit",
+  "version": "0.1.0",
+  "description": "React badge kit for rendering featured-on links with auto-generated config.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./components/FeaturedOn": "./src/components/FeaturedOn.js",
+    "./config/badges": "./src/config/featuredLinks/badgesConfig.json"
+  },
+  "scripts": {
+    "postinstall": "node scripts/postinstall.cjs"
+  },
+  "files": [
+    "src",
+    "scripts"
+  ],
+  "keywords": [
+    "badge",
+    "react",
+    "featured",
+    "links"
+  ],
+  "author": "",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=17.0.0"
+  },
+  "dependencies": {
+    "prop-types": "^15.8.1"
+  }
+}

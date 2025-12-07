@@ -1,0 +1,22 @@
+{
+  "example1": {
+    "href": "https://example1.com",
+    "imgSrc": "https://example1.com/logo.png",
+    "alt": "Example 1",
+    "title": "Featured on Example 1",
+    "width": "150px",
+    "height": "50px",
+    "target": "_blank",
+    "customClass": "hover:scale-105 transition-transform"
+  },
+  "example2": {
+    "href": "https://example2.com",
+    "imgSrc": "https://example2.com/logo.png",
+    "alt": "Example 2",
+    "title": "Featured on Example 2",
+    "width": "150px",
+    "height": "50px",
+    "target": "_blank",
+    "customClass": "hover:scale-105 transition-transform"
+  }
+}
